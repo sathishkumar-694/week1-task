@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Portfolio</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background: #f4f4f4; color: #222; }
+    header { background: #2c3e50; color: white; padding: 15px 25px; }
+    header h1 { margin: 0 0 8px 0; font-size: 24px; }
+    nav a { color: white; text-decoration: none; margin-right: 15px; font-size: 14px; }
+    nav a:hover { text-decoration: underline; }
+    main { max-width: 900px; margin: 20px auto; padding: 0 15px; }
+    section { background: white; padding: 20px; margin-bottom: 18px; border: 1px solid #ddd; }
+    h2 { margin-top: 0; color: #2c3e50; border-bottom: 1px solid #ccc; padding-bottom: 6px; }
+    .profile-img { width: 120px; height: 120px; border-radius: 50%; object-fit: cover; }
+    .projects { display: flex; gap: 15px; }
+    .card { flex: 1; border: 1px solid #ccc; padding: 10px; background: #fafafa; }
+    .card img { width: 100%; height: 130px; object-fit: cover; }
+    .card h3 { margin: 8px 0 5px 0; font-size: 16px; }
+    .card p { font-size: 13px; margin: 0; }
+    label { display: block; margin-top: 10px; font-weight: bold; font-size: 14px; }
+    input, textarea { width: 100%; max-width: 450px; padding: 7px; margin-top: 4px; box-sizing: border-box; }
+    button { margin-top: 12px; padding: 8px 18px; background: #2c3e50; color: white; border: none; cursor: pointer; }
+    footer { background: #2c3e50; color: white; text-align: center; padding: 12px; font-size: 13px; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Alex Rivera</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about">
+      <h2>About Me</h2>
+      <img src="images/profile.png" alt="Profile photo of Alex Rivera" class="profile-img">
+      <p>Hello! I am Alex Rivera, a beginner web developer learning HTML to build clean and simple web pages.</p>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul>
+        <li>HTML5 Basics</li>
+        <li>Semantic Elements</li>
+        <li>Forms and Inputs</li>
+        <li>Basic CSS</li>
+        <li>VS Code</li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="projects">
+        <div class="card">
+          <img src="images/project-tasks.png" alt="Screenshot of TaskFlow to-do list project">
+          <h3>TaskFlow Tracker</h3>
+          <p>A simple daily to-do list web page to track study tasks.</p>
+        </div>
+        <div class="card">
+          <img src="images/project-weather.png" alt="Screenshot of SkyCast weather forecast project">
+          <h3>SkyCast Weather</h3>
+          <p>A weather dashboard showing daily temperatures and forecasts.</p>
+        </div>
+        <div class="card">
+          <img src="images/project-recipes.png" alt="Screenshot of Sage and Spoon recipe website">
+          <h3>Sage &amp; Spoon</h3>
+          <p>A basic recipe website with meal cards and descriptions.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <form action="#" method="post">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+        <label for="message">Message:</label>
+        <textarea id="message" name="message" rows="4" placeholder="Write your message" required></textarea><br>
+
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Alex Rivera | Simple HTML Portfolio</p>
+  </footer>
+
+</body>
+</html>
